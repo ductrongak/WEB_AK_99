@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Công Nghệ AK99 - Tin tức công nghệ mới nhất</title>
+    <meta name="description" content="Trang tin công nghệ hàng đầu Việt Nam, cập nhật tin tức, đánh giá sản phẩm mới nhất">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#FF2D55",
+                        secondary: "#1A1A1A",
+                        accent: "#007AFF"
+                    },
+                    fontFamily: {
+                        'sans': ['"Be Vietnam Pro"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between py-4">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
+                        <i class="fas fa-bolt text-white"></i>
+                    </div>
+                    <h1 class="text-xl font-bold text-secondary">CÔNG NGHỆ AK99</h1>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#" class="text-secondary font-medium hover:text-primary transition-colors">TRANG CHỦ</a>
+                    <a href="#" class="text-gray-600 hover:text-primary transition-colors">TIN MỚI</a>
+                    <a href="#" class="text-gray-600 hover:text-primary transition-colors">ĐÁNH GIÁ</a>
+                    <a href="#" class="text-gray-600 hover:text-primary transition-colors">MẸO HAY</a>
+                    <a href="#" class="text-gray-600 hover:text-primary transition-colors">VIDEO</a>
+                </div>
+                
+                <div class="flex items-center space-x-4">
+                    <button class="md:hidden text-gray-600">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                    <button class="hidden md:flex items-center space-x-2 bg-primary text-white px-4 py-2 rounded-lg hover:bg-red-600 transition-colors">
+                        <i class="fas fa-bell"></i>
+                        <span>THEO DÕI</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="relative">
+        <img src="https://picsum.photos/1600/600?random=1" alt="Tin công nghệ nổi bật" class="w-full h-auto object-cover" loading="lazy">
+        <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent"></div>
+        <div class="container mx-auto px-4 absolute bottom-8 left-0 right-0">
+            <div class="max-w-2xl">
+                <span class="bg-primary text-white px-3 py-1 rounded-full text-sm font-medium">NỔI BẬT</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-white mt-4">iPhone 15 Pro Max chính thức ra mắt: Cập nhật toàn bộ thông số và giá bán</h2>
+                <p class="text-gray-200 mt-2">Apple vừa trình làng thế hệ iPhone mới với nhiều cải tiến đột phá về camera và hiệu năng</p>
+                <div class="flex items-center mt-4 space-x-4 text-white">
+                    <span class="text-sm"><i class="far fa-clock mr-1"></i> 2 giờ trước</span>
+                    <span class="text-sm"><i class="far fa-eye mr-1"></i> 12.4K lượt xem</span>
+                </div>
+                <button class="mt-6 bg-primary text-white px-6 py-3 rounded-lg font-medium hover:bg-red-600 transition-colors">
+                    XEM CHI TIẾT <i class="fas fa-arrow-right ml-2"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8">
+        <!-- Breaking News -->
+        <section class="mb-12">
+            <div class="flex items-center justify-between mb-6">
+                <h2 class="text-2xl font-bold text-secondary">TIN NÓNG 24H</h2>
+                <a href="#" class="text-primary font-medium hover:underline">Xem tất cả</a>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- News Item 1 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                    <div class="relative">
+                        <img src="https://picsum.photos/400/300?random=2" alt="Samsung ra mắt Galaxy S24" class="w-full h-48 object-cover" loading="lazy">
+                        <span class="absolute top-2 left-2 bg-primary text-white px-2 py-1 rounded text-xs font-medium">MỚI</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg mb-2">Galaxy S24 series chính thức lộ diện với chip Snapdragon 8 Gen 3</h3>
+                        <p class="text-gray-600 text-sm mb-4">Samsung dự kiến ra mắt dòng S24 vào đầu năm sau với nhiều nâng cấp đáng giá</p>
+                        <div class="flex justify-between text-sm text-gray-500">
+                            <span><i class="far fa-clock mr-1"></i> 4 giờ trước</span>
+                            <span><i class="far fa-eye mr-1"></i> 8.2K</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- News Item 2 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                    <div class="relative">
+                        <img src="https://picsum.photos/400/300?random=3" alt="Laptop gaming mới" class="w-full h-48 object-cover" loading="lazy">
+                        <span class="absolute top-2 left-2 bg-accent text-white px-2 py-1 rounded text-xs font-medium">GAMING</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg mb-2">Top 5 laptop gaming tốt nhất 2023: Hiệu năng mạnh, giá hợp lý</h3>
+                        <p class="text-gray-600 text-sm mb-4">Cập nhật những mẫu laptop chơi game đáng mua nhất hiện nay với cấu hình khủng</p>
+                        <div class="flex justify-between text-sm text-gray-500">
+                            <span><i class="far fa-clock mr-1"></i> 6 giờ trước</span>
+                            <span><i class="far fa-eye mr-1"></i> 15.7K</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- News Item 3 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                    <div class="relative">
+                        <img src="https://picsum.photos/400/300?random=4" alt="Windows 12" class="w-full h-48 object-cover" loading="lazy">
+                        <span class="absolute top-2 left-2 bg-secondary text-white px-2 py-1 rounded text-xs font-medium">PHẦN MỀM</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg mb-2">Windows 12 sẽ ra mắt vào năm 2024 với giao diện hoàn toàn mới</h3>
+                        <p class="text-gray-600 text-sm mb-4">Microsoft đang phát triển thế hệ Windows mới với nhiều thay đổi lớn về UI/UX</p>
+                        <div class="flex justify-between text-sm text-gray-500">
+                            <span><i class="far fa-clock mr-1"></i> 8 giờ trước</span>
+                            <span><i class="far fa-eye mr-1"></i> 21.3K</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- News Item 4 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                    <div class="relative">
+                        <img src="https://picsum.photos/400/300?random=5" alt="5G tại Việt Nam" class="w-full h-48 object-cover" loading="lazy">
+                        <span class="absolute top-2 left-2 bg-purple-600 text-white px-2 py-1 rounded text-xs font-medium">MẠNG</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg mb-2">Việt Nam chính thức triển khai mạng 5G trên toàn quốc từ quý 4/2023</h3>
+                        <p class="text-gray-600 text-sm mb-4">Các nhà mạng Viettel, VinaPhone, MobiFone đã sẵn sàng cung cấp dịch vụ 5G với tốc độ cao</p>
+                        <div class="flex justify-between text-sm text-gray-500">
+                            <span><i class="far fa-clock mr-1"></i> 10 giờ trước</span>
+                            <span><i class="far fa-eye mr-1"></i> 18.9K</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trending Section -->
+        <section class="mb-12">
+            <div class="flex items-center justify-between mb-6">
+                <h2 class="text-2xl font-bold text-secondary">XU HƯỚNG HOT</h2>
+                <a href="#" class="text-primary font-medium hover:underline">Xem tất cả</a>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <!-- Trending Left -->
+                <div class="lg:col-span-2">
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                        <img src="https://picsum.photos/800/500?random=6" alt="Xu hướng AI năm 2023" class="w-full h-64 object-cover" loading="lazy">
+                        <div class="p-6">
+                            <div class="flex items-center space-x-4 mb-4">
+                                <span class="bg-primary text-white px-3 py-1 rounded-full text-sm font-medium">AI</span>
+                                <span class="text-gray-500 text-sm">#ArtificialIntelligence #MachineLearning</span>
+                            </div>
+                            <h3 class="text-2xl font-bold mb-4">Top 10 xu hướng AI nổi bật nhất năm 2023: ChatGPT chỉ đứng thứ 3</h3>
+                            <p class="text-gray-600 mb-6">Công nghệ AI đang phát triển với tốc độ chóng mặt, mang đến những đột phá trong nhiều lĩnh vực từ y tế đến sáng tạo nội dung.</p>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center space-x-4">
+                                    <div class="w-10 h-10 rounded-full bg-gray-200"></div>
+                                    <div>
+                                        <p class="font-medium">Trần Minh Đức</p>
+                                        <p class="text-sm text-gray-500">Chuyên gia công nghệ</p>
+                                    </div>
+                                </div>
+                                <span class="text-gray-500 text-sm"><i class="far fa-eye mr-1"></i> 124.5K</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Trending Right -->
+                <div class="space-y-6">
+                    <!-- Trending Item 1 -->
+                    <div class="bg-white rounded-xl shadow-md p-4 flex items-start space-x-4 hover:shadow-lg transition-shadow">
+                        <img src="https://picsum.photos/120/120?random=7" alt="AirPods Pro 2" class="w-20 h-20 rounded-lg object-cover" loading="lazy">
+                        <div>
+                            <h4 class="font-bold mb-1">AirPods Pro 2 giảm giá sốc chỉ còn 4.5 triệu, có nên mua ngay?</h4>
+                            <div class="flex items-center text-sm text-gray-500 space-x-4">
+                                <span><i class="far fa-clock mr-1"></i> 5 giờ trước</span>
+                                <span><i class="far fa-comment mr-1"></i> 324</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Trending Item 2 -->
+                    <div class="bg-white rounded-xl shadow-md p-4 flex items-start space-x-4 hover:shadow-lg transition-shadow">
+                        <img src="https://picsum.photos/120/120?random=8" alt="Xiaomi 13T Pro" class="w-20 h-20 rounded-lg object-cover" loading="lazy">
+                        <div>
+                            <h4 class="font-bold mb-1">Xiaomi 13T Pro ra mắt: Flagship giá rẻ với camera Leica</h4>
+                            <div class="flex items-center text-sm text-gray-500 space-x-4">
+                                <span><i class="far fa-clock mr-1"></i> 7 giờ trước</span>
+                                <span><i class="far fa-comment mr-1"></i> 187</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Trending Item 3 -->
+                    <div class="bg-white rounded-xl shadow-md p-4 flex items-start space-x-4 hover:shadow-lg transition-shadow">
+                        <img src="https://picsum.photos/120/120?random=9" alt="Meta Quest 3" class="w-20 h-20 rounded-lg object-cover" loading="lazy">
+                        <div>
+                            <h4 class="font-bold mb-1">Meta Quest 3 đánh giá: VR thế hệ mới đáng mua nhất hiện nay</h4>
+                            <div class="flex items-center text-sm text-gray-500 space-x-4">
+                                <span><i class="far fa-clock mr-1"></i> 9 giờ trước</span>
+                                <span><i class="far fa-comment mr-1"></i> 256</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Trending Item 4 -->
+                    <div class="bg-white rounded-xl shadow-md p-4 flex items-start space-x-4 hover:shadow-lg transition-shadow">
+                        <img src="https://picsum.photos/120/120?random=10" alt="TikTok Shop" class="w-20 h-20 rounded-lg object-cover" loading="lazy">
+                        <div>
+                            <h4 class="font-bold mb-1">TikTok Shop bùng nổ tại Việt Nam: Lợi nhuận khủng từ livestream bán hàng</h4>
+                            <div class="flex items-center text-sm text-gray-500 space-x-4">
+                                <span><i class="far fa-clock mr-1"></i> 11 giờ trước</span>
+                                <span><i class="far fa-comment mr-1"></i> 432</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Video Section -->
+        <section class="mb-12">
+            <div class="flex items-center justify-between mb-6">
+                <h2 class="text-2xl font-bold text-secondary">VIDEO NỔI BẬT</h2>
+                <a href="#" class="text-primary font-medium hover:underline">Xem tất cả</a>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Video Item 1 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                    <div class="relative">
+                        <img src="https://picsum.photos/400/225?random=11" alt="Video đánh giá iPhone 15" class="w-full h-48 object-cover" loading="lazy">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="w-16 h-16 bg-primary bg-opacity-80 rounded-full flex items-center justify-center">
+                                <i class="fas fa-play text-white text-2xl"></i>
+                            </div>
+                        </div>
+                        <span class="absolute bottom-2 right-2 bg-black bg-opacity-70 text-white px-2 py-1 rounded text-xs">12:45</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold mb-2">Trải nghiệm thực tế iPhone 15 Pro Max: Đáng nâng cấp từ iPhone 14?</h3>
+                        <div class="flex items-center justify-between text-sm text-gray-500">
+                            <span><i class="far fa-clock mr-1"></i> 3 giờ trước</span>
+                            <span><i class="far fa-eye mr-1"></i> 45.2K</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Video Item 2 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                    <div class="relative">
+                        <img src="https://picsum.photos/400/225?random=12" alt="Video hướng dẫn Photoshop" class="w-full h-48 object-cover" loading="lazy">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="w-16 h-16 bg-primary bg-opacity-80 rounded-full flex items-center justify-center">
+                                <i class="fas fa-play text-white text-2xl"></i>
+                            </div>
+                        </div>
+                        <span class="absolute bottom-2 right-2 bg-black bg-opacity-70 text-white px-2 py-1 rounded text-xs">08:22</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold mb-2">Hướng dẫn Photoshop AI: Tạo hình ảnh nghệ thuật chỉ với 1 câu lệnh</h3>
+                        <div class="flex items-center justify-between text-sm text-gray-500">
+                            <span><i class="far fa-clock mr-1"></i> 5 giờ trước</span>
+                            <span><i class="far fa-eye mr-1"></i> 32.7K</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Video Item 3 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                    <div class="relative">
+                        <img src="https://picsum.photos/400/225?random=13" alt="Video đánh giá laptop" class="w-full h-48 object-cover" loading="lazy">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="w-16 h-16 bg-primary bg-opacity-80 rounded-full flex items-center justify-center">
+                                <i class="fas fa-play text-white text-2xl"></i>
+                            </div>
+                        </div>
+                        <span class="absolute bottom-2 right-2 bg-black bg-opacity-70 text-white px-2 py-1 rounded text-xs">15:18</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold mb-2">Đánh giá Asus ROG Strix G16: Laptop gaming mạnh nhất tầm giá 30 triệu</h3>
+                        <div class="flex items-center justify-between text-sm text-gray-500">
+                            <span><i class="far fa-clock mr-1"></i> 7 giờ trước</span>
+                            <span><i class="far fa-eye mr-1"></i> 28.4K</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Subscription -->
+        <section class="bg-gradient-to-r from-primary to-accent rounded-xl p-8 mb-12">
+            <div class="max-w-4xl mx-auto text-center text-white">
+                <h2 class="text-2xl font-bold mb-4">ĐĂNG KÝ NHẬN TIN CÔNG NGHỆ MỚI NHẤT</h2>
+                <p class="mb-6">Nhận thông báo ngay khi có tin tức nóng hổi, đánh giá sản phẩm và các chương trình khuyến mãi đặc biệt</p>
+                <div class="flex flex-col md:flex-row gap-4 max-w-2xl mx-auto">
+                    <input type="email" placeholder="Nhập email của bạn" class="flex-1 px-4 py-3 rounded-lg focus:outline-none text-gray-800">
+                    <button class="bg-secondary text-white px-6 py-3 rounded-lg font-medium hover:bg-gray-800 transition-colors">
+                        ĐĂNG KÝ NGAY <i class="fas fa-paper-plane ml-2"></i>
+                    </button>
+                </div>
+                <p class="text-sm mt-4 opacity-80">Chúng tôi cam kết không spam và bảo mật thông tin của bạn</p>
+            </div>
+        </section>
+
+        <!-- Product Reviews -->
+        <section class="mb-12">
+            <div class="flex items-center justify-between mb-6">
+                <h2 class="text-2xl font-bold text-secondary">ĐÁNH GIÁ SẢN PHẨM</h2>
+                <a href="#" class="text-primary font-medium hover:underline">Xem tất cả</a>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Review Item 1 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                    <div class="relative">
+                        <img src="https://picsum.photos/400/300?random=14" alt="Samsung Galaxy Z Fold5" class="w-full h-48 object-cover" loading="lazy">
+                        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                            <div class="flex items-center">
+                                <div class="flex items-center">
+                                    <i class="fas fa-star text-yellow-400"></i>
+                                    <i class="fas fa-star text-yellow-400"></i>
+                                    <i class="fas fa-star text-yellow-400"></i>
+                                    <i class="fas fa-star text-yellow-400"></i>
+                                    <i class="fas fa-star-half-alt text-yellow-400"></i>
+                                    <span class="text-white text-sm ml-1">4.5</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold mb-2">Samsung Galaxy Z Fold5: Đã khắc phục được điểm yếu lớn nhất?</h3>
+                        <p class="text-gray-600 text-sm mb-4">Thế hệ Fold mới nhất của Samsung mang đến nhiều cải tiến về độ bền và bản lề</p>
+                        <div class="flex items-center justify-between text-sm">
+                            <span class="text-primary font-medium">35.990.000₫</span>
+                            <span class="text-gray-500">12 đánh giá</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Review Item 2 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                    <div class="relative">
+                        <img src="https://picsum.photos/400/300?random=15" alt="Apple Watch Ultra 2" class="w-full h-48 object-cover" loading="lazy">
+                        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                            <div class="flex items-center">
+                                <div class="flex items-center">
+                                    <i class="fas fa-star text-yellow-400"></i>
+                                    <i class="fas fa-star text-yellow-400"></i>
+                                    <i class="fas fa-star text-yellow-400"></i>
+                                    <i class="fas fa-star text-yellow-400"></i>
+                                    <i class="fas fa-star text-yellow-400"></i>
+                                    <span class="text-white text-sm ml-1">5.0</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold mb-2">Apple Watch Ultra 2: Đồng hồ thông minh mạnh nhất thế giới</h3>
+                        <p class="text-gray-600 text-sm mb-4">Nâng cấp chip S9, màn hình sáng hơn và nhiều tính năng dành cho vận động viên</p>
+                        <div class="flex items-center justify-between text-sm">
+                            <span class="text-primary font-medium">24.990.000₫</span>
+                            <span class="text-gray-500">8 đánh giá</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Review Item 3 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                    <div class="relative">
+                        <img src="https://picsum.photos/400/300?random=16" alt="Sony WH-1000XM5" class="w-full h-48 object-cover" loading="lazy">
+                        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                            <div class="flex items-center">
+                                <div class="flex items-center">
+                                    <i class="fas fa-star text-yellow-400"></i>
+                                    <i class="fas fa-star text-yellow-400"></i>
+                                    <i class="fas fa-star text-yellow-400"></i>
+                                    <i class="fas fa-star text-yellow-400"></i>
+                                    <i class="fas fa-star text-yellow-400"></i>
+                                    <span class="text-white text-sm ml-1">5.0</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold mb-2">Sony WH-1000XM5: Tai nghe chống ồn tốt nhất 2023</h3>
+                        <p class="text-gray-600 text-sm mb-4">Chất âm tuyệt vời, chống ồn hàng đầu và thiết kế sang trọng</p>
+                        <div class="flex items-center justify-between text-sm">
+                            <span class="text-primary font-medium">7.990.000₫</span>
+                            <span class="text-gray-500">24 đánh giá</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Review Item 4 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition-shadow">
+                    <div class="relative">
+                        <img src="https://picsum.photos/400/300?random=17" alt="Dyson V12 Detect Slim" class="w-full h-48 object-cover" loading="lazy">
+                        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                            <div class="flex items-center">
+                                <div class="flex items-center">
+                                    <i class="fas fa-star text-yellow-400"></i>
+                                    <i class="fas fa-star text-yellow-400"></i>
+                                    <i class="fas fa-star text-yellow-400"></i>
+                                    <i class="fas fa-star text-yellow-400"></i>
+                                    <i class="far fa-star text-yellow-400"></i>
+                                    <span class="text-white text-sm ml-1">4.0</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold mb-2">Dyson V12 Detect Slim: Máy hút bụi thông minh đáng mua nhất</h3>
+                        <p class="text-gray-600 text-sm mb-4">Công nghệ laser phát hiện bụi bẩn, lực hút mạnh và thiết kế gọn nhẹ</p>
+                        <div class="flex items-center justify-between text-sm">
+                            <span class="text-primary font-medium">15.990.000₫</span>
+                            <span class="text-gray-500">16 đánh giá</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-secondary text-white pt-12 pb-6">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <!-- Column 1 -->
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
+                            <i class="fas fa-bolt text-white"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">CÔNG NGHỆ AK99</h3>
+                    </div>
+                    <p class="text-gray-300 mb-4">Trang tin công nghệ hàng đầu Việt Nam, cung cấp thông tin mới nhất về sản phẩm, đánh giá và xu hướng công nghệ.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-primary transition-colors">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Column 2 -->
+                <div>
+                    <h4 class="text-lg font-bold mb-4">DANH MỤC</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Tin tức công nghệ</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Đánh giá sản phẩm</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Thủ thuật - Mẹo hay</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Video công nghệ</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Diễn đàn thảo luận</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Column 3 -->
+                <div>
+                    <h4 class="text-lg font-bold mb-4">THƯƠNG HIỆU</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Apple</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Samsung</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Xiaomi</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Oppo</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-primary transition-colors">Sony</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Column 4 -->
+                <div>
+                    <h4 class="text-lg font-bold mb-4">LIÊN HỆ</h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-start space-x-3">
+                            <i class="fas fa-map-marker-alt mt-1 text-primary"></i>
+                            <span class="text-gray-300">Tòa nhà Tech Tower, 123 Lê Lợi, Q.1, TP.HCM</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-phone-alt text-primary"></i>
+                            <span class="text-gray-300">1900 1234</span>
+                        </li>
+                        <li class="flex items-center space-x-3">
+                            <i class="fas fa-envelope text-primary"></i>
+                            <span class="text-gray-300">contact@congngheak99.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 pt-6">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-gray-400 text-sm mb-4 md:mb-0">© 2023 Công Nghệ AK99. All rights reserved.</p>
+                    <div class="flex space-x-6">
+                        <a href="#" class="text-gray-400 hover:text-primary transition-colors text-sm">Điều khoản sử dụng</a>
+                        <a href="#" class="text-gray-400 hover:text-primary transition-colors text-sm">Chính sách bảo mật</a>
+                        <a href="#" class="text-gray-400 hover:text-primary transition-colors text-sm">Giới thiệu</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu -->
+    <div class="fixed inset-0 bg-black bg-opacity-80 z-50 hidden" id="mobileMenu">
+        <div class="absolute top-0 right-0 p-4">
+            <button id="closeMobileMenu" class="text-white text-2xl">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="flex flex-col items-center justify-center h-full text-white space-y-8">
+            <a href="#" class="text-2xl font-medium hover:text-primary transition-colors">TRANG CHỦ</a>
+            <a href="#" class="text-2xl font-medium hover:text-primary transition-colors">TIN MỚI</a>
+            <a href="#" class="text-2xl font-medium hover:text-primary transition-colors">ĐÁNH GIÁ</a>
+            <a href="#" class="text-2xl font-medium hover:text-primary transition-colors">MẸO HAY</a>
+            <a href="#" class="text-2xl font-medium hover:text-primary transition-colors">VIDEO</a>
+            <button class="flex items-center space-x-2 bg-primary text-white px-6 py-3 rounded-lg font-medium hover:bg-red-600 transition-colors mt-8">
+                <i class="fas fa-bell"></i>
+                <span>THEO DÕI</span>
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // Mobile menu toggle
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileMenu = document.getElementById('mobileMenu');
+            const menuToggle = document.querySelector('button.md\\:hidden');
+            const closeMenu = document.getElementById('closeMobileMenu');
+            
+            if (menuToggle) {
+                menuToggle.addEventListener('click', function() {
+                    mobileMenu.classList.remove('hidden');
+                });
+            }
+            
+            if (closeMenu) {
+                closeMenu.addEventListener('click', function() {
+                    mobileMenu.classList.add('hidden');
+                });
+            }
+            
+            // Navigation function for all links
+            document.querySelectorAll('a[href="#"]').forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const text = this.textContent.trim();
+                    console.log('Navigating to:', text);
+                    
+                    if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                });
+            });
+            
+            // Newsletter form submission
+            const newsletterForm = document.querySelector('.bg-gradient-to-r.from-primary.to-accent button');
+            if (newsletterForm) {
+                newsletterForm.addEventListener('click', function() {
+                    const emailInput = document.querySelector('.bg-gradient-to-r.from-primary.to-accent input[type="email"]');
+                    if (emailInput && emailInput.value) {
+                        alert('Cảm ơn bạn đã đăng ký nhận tin từ Công Nghệ AK99!');
+                        emailInput.value = '';
+                    } else {
+                        alert('Vui lòng nhập địa chỉ email của bạn');
+                    }
+                });
+            }
+            
+            // View counter animation
+            const viewCounters = document.querySelectorAll('.far.fa-eye').forEach(icon => {
+                const parent = icon.closest('span');
+                if (parent) {
+                    const views = parent.textContent.trim().replace(/\D/g, '');
+                    if (views) {
+                        let count = 0;
+                        const target = parseInt(views.replace(/\./g, '').replace('K', '000'));
+                        const increment = target / 30;
+                        
+                        const timer = setInterval(() => {
+                            count += increment;
+                            if (count >= target) {
+                                clearInterval(timer);
+                                count = target;
+                            }
+                            
+                            let displayCount;
+                            if (target >= 1000) {
+                                displayCount = (count / 1000).toFixed(1) + 'K';
+                            } else {
+                                displayCount = Math.floor(count);
+                            }
+                            
+                            parent.textContent = parent.textContent.replace(views, displayCount);
+                        }, 30);
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
